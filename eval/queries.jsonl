@@ -1,0 +1,70 @@
+{"id": "q01", "category": "exact_func", "query": "get_price 的完整调用方式是什么？", "target_type": "function", "expected_ids": ["func:get_price"]}
+{"id": "q02", "category": "exact_func", "query": "get_bars 怎么取 5 分钟 K 线？", "target_type": "function", "expected_ids": ["func:get_bars"]}
+{"id": "q03", "category": "exact_func", "query": "get_fundamentals 查询财务数据的签名", "target_type": "function", "expected_ids": ["func:get_fundamentals"]}
+{"id": "q04", "category": "exact_func", "query": "run_daily 定时任务的用法", "target_type": "function", "expected_ids": ["func:run_daily"]}
+{"id": "q05", "category": "exact_func", "query": "order_target_value 按目标市值下单", "target_type": "function", "expected_ids": ["func:order_target_value"]}
+{"id": "q06", "category": "exact_func", "query": "get_billboard_list 龙虎榜接口怎么用", "target_type": "function", "expected_ids": ["func:get_billboard_list"]}
+{"id": "q07", "category": "exact_func", "query": "get_money_flow 资金流向接口说明", "target_type": "function", "expected_ids": ["func:get_money_flow"]}
+{"id": "q08", "category": "exact_func", "query": "get_mtss 融资融券明细接口", "target_type": "function", "expected_ids": ["func:get_mtss"]}
+{"id": "q09", "category": "exact_func", "query": "get_industry_stocks 取行业成分股", "target_type": "function", "expected_ids": ["func:get_industry_stocks"]}
+{"id": "q10", "category": "exact_func", "query": "get_index_weights 取指数权重", "target_type": "function", "expected_ids": ["func:get_index_weights"]}
+{"id": "q11", "category": "exact_func", "query": "get_all_securities 获取全部证券列表", "target_type": "function", "expected_ids": ["func:get_all_securities"]}
+{"id": "q12", "category": "exact_func", "query": "history 取历史行情窗口", "target_type": "function", "expected_ids": ["func:history"]}
+{"id": "q13", "category": "typo_func", "query": "get_prices 这个函数是不是写错了，应该用哪个", "target_type": "function", "expected_ids": ["func:get_price"]}
+{"id": "q14", "category": "typo_func", "query": "get_bar 返回的是日线还是分钟线", "target_type": "function", "expected_ids": ["func:get_bars"]}
+{"id": "q15", "category": "typo_func", "query": "get_fundamental 查估值表", "target_type": "function", "expected_ids": ["func:get_fundamentals"]}
+{"id": "q16", "category": "typo_func", "query": "run_dayly 每天收盘前运行怎么写", "target_type": "function", "expected_ids": ["func:run_daily"]}
+{"id": "q17", "category": "typo_func", "query": "order_target_values 按目标市值调仓", "target_type": "function", "expected_ids": ["func:order_target_value"]}
+{"id": "q18", "category": "typo_func", "query": "set_order_costs 设置佣金和印花税", "target_type": "function", "expected_ids": ["func:set_order_cost"]}
+{"id": "q19", "category": "typo_func", "query": "get_all_security 列出所有股票", "target_type": "function", "expected_ids": ["func:get_all_securities"]}
+{"id": "q20", "category": "typo_func", "query": "get_index_weight 查成分股权重", "target_type": "function", "expected_ids": ["func:get_index_weights"]}
+{"id": "q21", "category": "typo_func", "query": "atribute_history 取过去几天收盘价", "target_type": "function", "expected_ids": ["func:attribute_history"]}
+{"id": "q22", "category": "typo_func", "query": "get_current_datas 拿当天涨跌停价", "target_type": "function", "expected_ids": ["func:get_current_data"]}
+{"id": "q23", "category": "typo_func", "query": "histroy 历史行情函数", "target_type": "function", "expected_ids": ["func:history"]}
+{"id": "q24", "category": "typo_func", "query": "set_benchmakr 设置基准", "target_type": "function", "expected_ids": ["func:set_benchmark"]}
+{"id": "q25", "category": "mixed_intent", "query": "用 get_price 按分钟取前复权行情，字段只要 close", "target_type": "function", "expected_ids": ["func:get_price"]}
+{"id": "q26", "category": "mixed_intent", "query": "run_daily 每天 14:50 定时执行一个自定义函数", "target_type": "function", "expected_ids": ["func:run_daily"]}
+{"id": "q27", "category": "mixed_intent", "query": "get_fundamentals 按 statDate 查某季度财务数据", "target_type": "function", "expected_ids": ["func:get_fundamentals"]}
+{"id": "q28", "category": "mixed_intent", "query": "get_index_weights 查沪深300成分股权重和日期参数", "target_type": "function", "expected_ids": ["func:get_index_weights"]}
+{"id": "q29", "category": "mixed_intent", "query": "order_target_value 把某只股票调到目标市值", "target_type": "function", "expected_ids": ["func:order_target_value"]}
+{"id": "q30", "category": "mixed_intent", "query": "get_money_flow 查主力资金净流入和超大单", "target_type": "function", "expected_ids": ["func:get_money_flow"]}
+{"id": "q31", "category": "mixed_intent", "query": "get_mtss 融资融券余额和买入额明细", "target_type": "function", "expected_ids": ["func:get_mtss"]}
+{"id": "q32", "category": "mixed_intent", "query": "get_billboard_list 龙虎榜买卖席位数据", "target_type": "function", "expected_ids": ["func:get_billboard_list"]}
+{"id": "q33", "category": "mixed_intent", "query": "set_order_cost 设置佣金、印花税和最低手续费", "target_type": "function", "expected_ids": ["func:set_order_cost"]}
+{"id": "q34", "category": "mixed_intent", "query": "get_current_data 取当天开盘价、是否停牌和涨跌停价", "target_type": "function", "expected_ids": ["func:get_current_data"]}
+{"id": "q35", "category": "mixed_intent", "query": "get_all_securities 所有股票列表带上市退市日期", "target_type": "function", "expected_ids": ["func:get_all_securities"]}
+{"id": "q36", "category": "mixed_intent", "query": "history 取过去 N 天收盘价做均线", "target_type": "function", "expected_ids": ["func:history"]}
+{"id": "q37", "category": "cn_table_field", "query": "市盈率 TTM 在财务估值表里对应哪个字段", "target_type": "table_column", "expected_ids": ["col:valuation.pe_ratio"]}
+{"id": "q38", "category": "cn_table_field", "query": "换手率字段在 valuation 表里叫什么", "target_type": "table_column", "expected_ids": ["col:valuation.turnover_ratio"]}
+{"id": "q39", "category": "cn_table_field", "query": "净利润在利润表里是哪个列", "target_type": "table_column", "expected_ids": ["col:income.net_profit"]}
+{"id": "q40", "category": "cn_table_field", "query": "流动资产合计对应资产负债表哪个字段", "target_type": "table_column", "expected_ids": ["col:balance.total_current_assets"]}
+{"id": "q41", "category": "cn_table_field", "query": "ROE 净资产收益率在财务指标表里怎么取", "target_type": "table_column", "expected_ids": ["col:indicator.roe"]}
+{"id": "q42", "category": "cn_table_field", "query": "总市值字段在哪张表、叫什么名字", "target_type": "table_column", "expected_ids": ["col:valuation.market_cap"]}
+{"id": "q43", "category": "cn_table_field", "query": "十大股东持股情况在哪个数据表", "target_type": "table_column", "expected_ids": ["table:STK_SHAREHOLDER_TOP10"]}
+{"id": "q44", "category": "cn_table_field", "query": "分红除权除息数据查哪张表", "target_type": "table_column", "expected_ids": ["table:STK_XR_XD"]}
+{"id": "q45", "category": "cn_table_field", "query": "北向资金持股比例字段", "target_type": "table_column", "expected_ids": ["col:STK_HK_HOLD_INFO.share_ratio"]}
+{"id": "q46", "category": "cn_table_field", "query": "限售股实际解禁日期字段", "target_type": "table_column", "expected_ids": ["col:STK_LIMITED_SHARES_UNLIMIT.actual_unlimited_date"]}
+{"id": "q47", "category": "cn_table_field", "query": "销售毛利率在 indicator 表里的列名", "target_type": "table_column", "expected_ids": ["col:indicator.gross_profit_margin"]}
+{"id": "q48", "category": "cn_table_field", "query": "基本每股收益是 income 表哪个字段", "target_type": "table_column", "expected_ids": ["col:income.basic_eps"]}
+{"id": "q49", "category": "param_and_pitfall", "query": "get_price 的 count 和 start_date 能不能同时传，默认值是什么", "target_type": "function", "expected_ids": ["func:get_price"]}
+{"id": "q50", "category": "param_and_pitfall", "query": "get_price 回测里 end_date 传当天会不会引入未来函数", "target_type": "function", "expected_ids": ["func:get_price"]}
+{"id": "q51", "category": "param_and_pitfall", "query": "set_option('use_real_price') 默认值以及必须在哪里调用", "target_type": "function", "expected_ids": ["func:set_option"]}
+{"id": "q52", "category": "param_and_pitfall", "query": "get_fundamentals 的 statDate 和 date 有什么区别，为什么盘后才有估值", "target_type": "function", "expected_ids": ["func:get_fundamentals"]}
+{"id": "q53", "category": "param_and_pitfall", "query": "set_commission 已废弃了，应该换成哪个函数", "target_type": "function", "expected_ids": ["func:set_commission"]}
+{"id": "q54", "category": "param_and_pitfall", "query": "run_daily 和 handle_data 能不能同时使用，time='every_bar' 有什么限制", "target_type": "function", "expected_ids": ["func:run_daily"]}
+{"id": "q55", "category": "param_and_pitfall", "query": "get_trade_days 最多能取到未来哪一天", "target_type": "function", "expected_ids": ["func:get_trade_days"]}
+{"id": "q56", "category": "param_and_pitfall", "query": "get_money_flow 回测中为什么返回条数比 count 少一条", "target_type": "function", "expected_ids": ["func:get_money_flow"]}
+{"id": "q57", "category": "param_and_pitfall", "query": "get_current_data 返回的 dict 能不能存到第二天继续用", "target_type": "function", "expected_ids": ["func:get_current_data"]}
+{"id": "q58", "category": "param_and_pitfall", "query": "get_bars 的 include_now 参数默认值和含义", "target_type": "function", "expected_ids": ["func:get_bars"]}
+{"id": "q59", "category": "param_and_pitfall", "query": "order_target_value 开平仓时目标方向怎么填", "target_type": "function", "expected_ids": ["func:order_target_value"]}
+{"id": "q60", "category": "param_and_pitfall", "query": "get_concept_stocks 行业分类历史调整要注意什么", "target_type": "function", "expected_ids": ["func:get_concept_stocks"]}
+{"id": "q61", "category": "v2_expanded", "query": "MACD 指标怎么调用，SHORT/LONG/MID 参数默认值是多少", "target_type": "function", "expected_ids": ["func:technical_analysis.MACD"]}
+{"id": "q62", "category": "v2_expanded", "query": "KDJ 随机指标的 N、M1、M2 参数含义", "target_type": "function", "expected_ids": ["func:technical_analysis.KDJ"]}
+{"id": "q63", "category": "v2_expanded", "query": "ATR 真实波幅怎么算，timeperiod 默认几", "target_type": "function", "expected_ids": ["func:technical_analysis.ATR"]}
+{"id": "q64", "category": "v2_expanded", "query": "alpha101 的 alpha_001 因子公式和 enddate 参数", "target_type": "function", "expected_ids": ["func:alpha101.alpha_001"]}
+{"id": "q65", "category": "v2_expanded", "query": "alpha191 的 alpha_001 因子怎么用，fq 默认值", "target_type": "function", "expected_ids": ["func:alpha191.alpha_001"]}
+{"id": "q66", "category": "v2_expanded", "query": "策略对象 Context 的 current_dt 和 universe 属性", "target_type": "object", "expected_ids": ["obj:Context"]}
+{"id": "q67", "category": "v2_expanded", "query": "Position 持仓对象的 avg_cost 和 closeable_amount 含义", "target_type": "object", "expected_ids": ["obj:Position"]}
+{"id": "q68", "category": "v2_expanded", "query": "Order 订单对象有哪些状态字段", "target_type": "object", "expected_ids": ["obj:Order"]}
+{"id": "q69", "category": "v2_expanded", "query": "MAC_MONEY_SUPPLY_MONTH 的 m2_yoy 同比增长率字段", "target_type": "table_column", "expected_ids": ["col:MAC_MONEY_SUPPLY_MONTH.m2_yoy"]}
+{"id": "q70", "category": "v2_expanded", "query": "场外基金 FUND_MAIN_INFO 表里的基金管理人字段叫什么", "target_type": "table_column", "expected_ids": ["col:FUND_MAIN_INFO.advisor"]}
